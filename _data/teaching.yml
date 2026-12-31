@@ -5,13 +5,13 @@
   when: "2025 — 2026"
 
 - title: "Reinforcement Learning"
-  detail: "M.Sc. Information Engineering, University of Pisa"
+  detail: "M.Sc. AI & Data Engineering, University of Pisa"
   when: "2021 — 2025"
 
 - title: "Non-Archimedean Artificial Intelligence"
-  detail: "M.Sc. Information Engineering, University of Pisa"
+  detail: "M.Sc. AI & Data Engineering, University of Pisa"
   when: "2021 — 2025"
 
 - title: "Elements of Programming"
-  detail: "B.Sc. Information Engineering, University of Pisa"
-  when: "2019 — 2025"
+  detail: "B.Sc. Computer Engineering, University of Pisa"
+  when: "2020 — 2024"
